@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this design, its models or its figures, please cite the research article (below) and, for specifications, Technical Report v1.0 in the same repository."
+title: "AI Rickshaw: A Secure, Geofenced, Solar-Assisted Autonomous Electric Rickshaw for Bangladesh and the Displacement Risk to the Lowest-Income Transport Workers"
+type: article
+version: "1.0"
+date-released: "2026-09-16"
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/israfeelmasum/aiRikha"
+authors:
+  - family-names: Israfeel
+    given-names: Md
+    email: israfeel.us@gmail.com
+    affiliation: "Fellow Technology LLC; ICT Bangladesh; University of Central Florida"
+keywords:
+  - cyber-security
+  - secure by design
+  - ISO/SAE 21434
+  - autonomous vehicles
+  - electric rickshaw
+  - Bangladesh
+  - low-speed automated driving
+  - machine learning perception
+  - just transition
+identifiers:
+  - type: doi
+    value: 10.13140/RG.2.2.35450.45767
+    description: "ResearchGate preprint, 16 September 2026"
+  - type: url
+    value: https://www.researchgate.net/publication/414380558
+    description: "ResearchGate preprint page"
+# after the arXiv identifier is issued (submitted 16 September 2026), add:
+#  - type: doi
+#    value: 10.48550/arXiv.2609.NNNNN
+#    description: "arXiv preprint (cs.CR; cross-listed cs.AI, cs.LG, cs.SE)"
+# after Preprints.org posts it (ID 233681), add its DOI 10.20944/preprints2026MM.NNNN.v1

@@ -1,0 +1,37 @@
+arXiv submission metadata for the AI Rickshaw research article (copy each field into the arXiv submission form)
+====================================================================================================
+
+Title:
+AI Rickshaw: A Secure, Geofenced, Solar-Assisted Autonomous Electric Rickshaw for Bangladesh and the Displacement Risk to the Lowest-Income Transport Workers
+
+Authors:
+Md Israfeel (University of Central Florida)
+
+Abstract (1887 characters; arXiv limit 1,920):
+Bangladesh moves on rickshaws: a quarter of Dhaka's trips are made by cycle or battery-assisted rickshaw, and one to two million battery-run three-wheelers in the capital each support a driver from one of Bangladesh's lowest-income informal transport workforces. This article presents AI Rickshaw, a reference design for a driverless, app-summoned, solar-assisted electric rickshaw (AIR-1) that keeps the traditional three-wheel form, and uses it as a Bangladesh-specific case study in embodied artificial intelligence. Four contributions are made. First, a reference architecture adapted to lane-less, low-speed, high-density traffic. Second, software-enforced traffic compliance: geofenced operation in which highways, restricted roads, wrong-way movement and out-of-zone trips cannot be planned or executed, so that regulation becomes executable rather than merely instructive. Third, an integrated cyber-physical security architecture for theft, tampering, unauthorised control and passenger emergencies, in which a hard-wired safety microcontroller is the sole validated actuator gateway, so that compromise of the back end does not directly confer actuator authority. Fourth, an argument, with scenario evidence, that embodied AI, the combination of perception, robotics, electric actuation and digital platforms, can threaten the lowest-income manual occupations and not only knowledge work: under the base adoption scenario, substantial displacement of Dhaka's drivers could occur by 2041, and a just-transition framework of a per-vehicle-day levy, garage franchising, microfinance co-ownership and evidence-gated deployment is proposed. Solar energy is treated as assisting, not primary, supply. No physical prototype has yet been built; every quantitative value carries its evidence type, and the next phase is a hardware prototype validated in a private geofenced environment.
+
+Comments (387 characters; arXiv limit 400):
+20 pages, 11 figures, 14 tables, 45 references. Research article, version 1.0. Reference design with reduced-order models; no measured prototype results. The 119-page Technical Report v1.0 (supplementary reference design: specifications, bill of materials, models, threat and hazard analyses, scenario catalogue) and all figure and model sources: https://github.com/israfeelmasum/aiRikha
+
+Primary category (requires endorsement):  cs.CR  (Cryptography and Security)
+Cross-list categories:                    cs.AI  (Artificial Intelligence); cs.LG  (Machine Learning); cs.SE  (Software Engineering)
+                                          (same set as the author's earlier arXiv:2605.22604 [cs.CR])
+
+ACM classes (optional):  K.4.1; K.6.5; I.2.9; J.7
+MSC classes:             (leave blank)
+Journal reference:       (leave blank)
+DOI:                     (leave blank; the Zenodo DOI of the technical report goes in the comments if it exists at submission time)
+Report number:           (leave blank)
+
+Licence to select:       CC BY-NC-SA 4.0 (Creative Commons Attribution-NonCommercial-ShareAlike 4.0)
+Submission format:       PDF only (produced from a Word/LibreOffice manuscript, not from TeX; arXiv accepts this)
+File to upload:          AI_Rickshaw_Research_Article_v1.0.pdf (3.4 MB, fonts embedded, A4, 20 pages)
+
+Optional second submission (later): the technical report itself (AI_Rickshaw_Paper_v1.0.pdf, 119 pages, about 13 MB) under the same categories, with comments
+"Technical report accompanying arXiv:2609.NNNNN (the research article)"; or deposit the report on Zenodo only and cite its DOI from the article.
+
+Submitted 16 September 2026 as arXiv submission 8086014 (primary cs.CR; cross-lists cs.AI, cs.LG, cs.SE; CC BY-NC-SA 4.0). Identifier follows by e-mail on announcement.
+
+Also submitted 16 September 2026 to Preprints.org (MDPI), Preprints ID 233681, subject Computer Science and Mathematics / Artificial Intelligence and Machine Learning; status Pending Check. Note: Preprints.org posts under CC BY 4.0 only (the document text keeps its CC BY-NC-SA statement). Related-website link: https://github.com/israfeelmasum/aiRikha
+
+Also posted 16 September 2026 on ResearchGate as a preprint (public PDF, licence CC BY-NC-SA 4.0): https://www.researchgate.net/publication/414380558 — DOI 10.13140/RG.2.2.35450.45767 (ResearchGate-minted).
